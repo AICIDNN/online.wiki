@@ -1,1 +1,1 @@
-Welcome to the online wiki!
+{{ghost_head}}
